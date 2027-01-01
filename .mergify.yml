@@ -9,8 +9,8 @@ queue_rules:
       - -merged
       - -closed
     merge_conditions:
-      - status-success=Pipeline Stack
-      - status-success=Application Stacks
+      - check-success=Pipeline Stack
+      - check-success=Application Stacks
     merge_method: squash
 
 pull_request_rules:
